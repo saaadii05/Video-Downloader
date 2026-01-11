@@ -1,4 +1,4 @@
-# Bippi Downloader
+# Video Downloader
 
 A modern, secure web-based application for downloading videos from various platforms.
 
